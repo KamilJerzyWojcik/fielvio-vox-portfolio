@@ -1,0 +1,35 @@
+import SwiftUI
+
+@main
+struct FielvioVoxApp: App {
+    @StateObject private var model = MobileModel()
+    @AppStorage(MobileLanguagePreference.storageKey) private var language = ""
+    @Environment(\.scenePhase) private var scenePhase
+
+    private var supportedCodes: Set<String> { Set(model.languages.map(\.code)) }
+    private var languageChoice: Binding<String> {
+        Binding(get: { MobileLanguagePreference.normalizedChoice(language, supportedCodes: supportedCodes) ?? language },
+                set: { language = MobileLanguagePreference.normalizedChoice($0, supportedCodes: supportedCodes) ?? $0 })
+    }
+
+    var body: some Scene {
+        WindowGroup {
+            MobileRootView(model: model, language: languageChoice)
+                .environment(\.locale, Locale(identifier: MobileLanguagePreference.localeIdentifier(
+                    choice: language, preferredLanguages: Locale.preferredLanguages, supportedCodes: supportedCodes)))
+                .onAppear { migrateLanguage(); model.applicationActivityChanged(scenePhase == .active) }
+                .onChange(of: language) { _, _ in migrateLanguage() }
+                .onChange(of: supportedCodes) { _, _ in migrateLanguage() }
+                .onChange(of: scenePhase) { _, phase in
+                    model.applicationActivityChanged(phase == .active)
+                }
+
+        }
+    }
+
+    private func migrateLanguage() {
+        guard let normalized = MobileLanguagePreference.migrate(in: .standard, supportedCodes: supportedCodes),
+              normalized != language else { return }
+        language = normalized
+    }
+}

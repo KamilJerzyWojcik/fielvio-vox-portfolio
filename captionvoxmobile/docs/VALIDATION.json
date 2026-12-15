@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 6,
+  "capturedAtUTC": "2026-11-08T21:33:36.496801+00:00",
+  "scope": "All 30 mobile translation pairs, shared few-shot examples, app versus system audio deactivation, simulator-only final verification",
+  "behaviorSpecification": "../APP-BEHAVIOR.md",
+  "humanReport": "ALL-PAIRS-2026-11-08.md",
+  "previousReport": "validation/2026-11-08-before-all-pairs.json",
+  "results": {
+    "core": {
+      "status": "PASS",
+      "tests": 53
+    },
+    "appIntegration": {
+      "status": "PASS",
+      "tests": 66,
+      "optInRealProviderSkipped": 1
+    },
+    "simulatorUI": {
+      "status": "PASS",
+      "tests": 44
+    },
+    "resourceIntegration": {
+      "status": "PASS",
+      "tests": 33
+    },
+    "runtimeRustControlled": {
+      "status": "PASS_EXISTING_TEST_BINARY",
+      "tests": 3,
+      "rebuiltThisCycle": false,
+      "librarySourceReceiptMatches": true
+    },
+    "automatedTestTotal": 199,
+    "freshSwiftPythonTestTotal": 196,
+    "localizedArtifact": {
+      "status": "PASS",
+      "platform": "iOS Simulator",
+      "edition": "full",
+      "displayName": "CaptionVox",
+      "bundleID": "pl.fielvio.captionvoxmobile",
+      "languages": [
+        "en",
+        "pl",
+        "de",
+        "fr",
+        "es",
+        "it"
+      ],
+      "keys": 81,
+      "values": 486,
+      "privacyDescriptions": 6,
+      "promptVariants": 134,
+      "appExecutableSHA256": "c261181e9d7f73aa22d39896cc2235aa66bfc5ee4f7eec5be47e63d920ba9cb5",
+      "catalogSHA256": "e0303fcf7688cbcffee38a598851def8633c054029deed7774b94e93faee8d43"
+    },
+    "simulatorReleaseBuild": "PASS",
+    "strictCodeSignatureVerification": "PASS",
+    "desktopPromptCompatibility": {
+      "status": "PASS",
+      "unchangedVariants": 104
+    },
+    "frozenInputs": "PASS_UNCHANGED",
+    "physicalDeviceAfterSimulatorOnlyRequest": "NOT_USED"
+  },
+  "modelEvaluation": {
+    "status": "BLOCKED_SIMULATOR_LOGIN",
+    "platform": "iOS_simulator",
+    "plannedSessions": 90,
+    "plannedDirections": 30,
+    "inputRecordings": 12,
+    "providerInferenceCalls": 0,
+    "semanticallyAssessableOutputs": 0,
+    "semanticPassRate": null,
+    "reason": "Real OpenAI login expired in the simulator; app returned to the login screen with a retry message.",
+    "run": "../evaluation/runs/2026-11-08-simulator-v2",
+    "priorPhysicalAttempts": "../evaluation/runs/2026-11-08-all-pairs-v1",
+    "priorPhysicalResultsExcludedFromSimulatorOutcome": true
+  },
+  "evidence": "evidence/all-pairs-2026-11-08/manifest.json",
+  "limitations": [
+    "No system audio capture in simulator.",
+    "No listening acceptance: evaluation output is muted.",
+    "No model quality result for 30 pairs until genuine simulator login and frozen run complete.",
+    "Rust tests executed from existing binary; native library sources match build receipt."
+  ]
+}

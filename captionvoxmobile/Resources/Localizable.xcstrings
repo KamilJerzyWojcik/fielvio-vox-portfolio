@@ -1,0 +1,4353 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "mobile.audioPriorityFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not adjust background audio. Restart the session."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się zmienić głośności tła. Uruchom sesję ponownie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Hintergrundlautstärke ließ sich nicht anpassen. Starte die Sitzung neu."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de régler le son de fond. Relancez la session."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo ajustar el audio de fondo. Reinicia la sesión."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile regolare l’audio di sottofondo. Riavvia la sessione."
+          }
+        }
+      },
+      "comment": "Error when changing background-audio volume fails, including lowering or restoring it. Ask the user to restart the session."
+    },
+    "mobile.audioUnavailable": {
+      "comment": "Error when the app’s native audio processing is unavailable. FielvioVox and iPhone are proper names; do not translate them.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox cannot process audio on this iPhone."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox nie może przetwarzać dźwięku na tym iPhonie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox kann auf diesem iPhone keinen Ton verarbeiten."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox ne peut pas traiter le son sur cet iPhone."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox no puede procesar el audio en este iPhone."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox non può elaborare l’audio su questo iPhone."
+          }
+        }
+      }
+    },
+    "mobile.automatic": {
+      "comment": "Picker option: detect the audio language, or follow supported iPhone language preferences for the interface, depending on context.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatycznie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatique"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automático"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatico"
+          }
+        }
+      }
+    },
+    "mobile.cancel": {
+      "comment": "Button that cancels the current sign-in attempt.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
+          }
+        }
+      }
+    },
+    "mobile.captionBackground": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Background opacity"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Krycie tła"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deckkraft des Hintergrunds"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opacité du fond"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opacidad del fondo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opacità dello sfondo"
+          }
+        }
+      },
+      "comment": "Label for the opacity of the black caption background, not its color."
+    },
+    "mobile.captionSample": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read captions comfortably in your language."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czytaj napisy wygodnie, w swoim języku."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lies Untertitel bequem in deiner Sprache."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisez les sous-titres dans votre langue."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee los subtítulos cómodamente en tu idioma."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi comodamente i sottotitoli nella tua lingua."
+          }
+        }
+      },
+      "comment": "Sample text in the caption appearance preview; it should demonstrate readable captions."
+    },
+    "mobile.captionSettings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captions"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisy"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untertitel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sous-titres"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subtítulos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sottotitoli"
+          }
+        }
+      },
+      "comment": "Options item and page title for caption appearance."
+    },
+    "mobile.captionSize": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text size"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozmiar tekstu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Textgröße"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taille du texte"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamaño del texto"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimensione del testo"
+          }
+        }
+      },
+      "comment": "Label for the caption text-size control."
+    },
+    "mobile.captions": {
+      "comment": "Mode name: captions in the original audio language, without translation.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original captions"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisy w oryginale"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Originaluntertitel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sous-titres originaux"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subtítulos originales"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sottotitoli originali"
+          }
+        }
+      }
+    },
+    "mobile.captionsHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read captions in the original language."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czytaj napisy w języku nagrania."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lies Untertitel in der Originalsprache."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisez les sous-titres dans la langue d’origine."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee los subtítulos en el idioma original."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi i sottotitoli nella lingua originale."
+          }
+        }
+      },
+      "comment": "Mode hint for captions in the original audio language."
+    },
+    "mobile.captureExplanation": {
+      "comment": "Explains the system screen-sharing permission used to capture another app’s audio and the ability to stop sharing.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share your screen to capture audio from another app. You can stop sharing at any time."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udostępnij ekran, aby przechwycić dźwięk z innej aplikacji. Możesz zatrzymać udostępnianie w dowolnej chwili."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teile deinen Bildschirm, um Audio aus einer anderen App zu erfassen. Du kannst die Freigabe jederzeit stoppen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partagez votre écran pour capter le son d’une autre application. Vous pouvez arrêter le partage à tout moment."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparte la pantalla para captar el audio de otra aplicación. Puedes dejar de compartirla cuando quieras."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condividi lo schermo per acquisire l’audio di un’altra app. Puoi interrompere la condivisione in qualsiasi momento."
+          }
+        }
+      }
+    },
+    "mobile.capturePaused": {
+      "comment": "Main-screen notice after system screen sharing ends, including screen lock. Explain that locking pauses listening and require explicit Resume. Also used for ambiguous userStopped, so describe the general lock behavior rather than asserting a proven cause. No automatic restart. Match the Resume button.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locking the screen pauses listening. Tap Resume."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blokada ekranu przerywa słuchanie. Wybierz Wznów."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Bildschirmsperre pausiert Audio. Wähle Fortsetzen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le verrouillage met l’écoute en pause. Touchez Reprendre."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquear la pantalla pausa la escucha. Pulsa Reanudar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il blocco schermo sospende l’ascolto. Tocca Riprendi."
+          }
+        }
+      }
+    },
+    "mobile.codeCopied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code copied"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod skopiowany"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code kopiert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code copié"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código copiado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codice copiato"
+          }
+        }
+      },
+      "comment": "Brief confirmation that the sign-in code was copied to the clipboard."
+    },
+    "mobile.completed": {
+      "comment": "Short status: the session has ended.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session ended"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesja zakończona"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sitzung beendet"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session terminée"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesión finalizada"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessione terminata"
+          }
+        }
+      }
+    },
+    "mobile.confirmingLogin": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking your sign-in…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdzamy logowanie…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmeldung wird geprüft…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification de la connexion…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprobando el inicio de sesión…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica dell’accesso…"
+          }
+        }
+      },
+      "comment": "Progress message while the app waits for confirmed sign-in; browser closure alone is not success."
+    },
+    "mobile.connecting": {
+      "comment": "Short status while the session connection is being prepared.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Łączenie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindung wird hergestellt"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connexion en cours"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione in corso"
+          }
+        }
+      }
+    },
+    "mobile.continueLogin": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open OpenAI"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz stronę OpenAI"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI öffnen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir OpenAI"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir OpenAI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri OpenAI"
+          }
+        }
+      },
+      "comment": "Button that opens the OpenAI sign-in page in the system browser. OpenAI is a proper name; do not translate it."
+    },
+    "mobile.copyCode": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy this code"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skopiuj ten kod"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiere diesen Code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiez ce code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia este código"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia questo codice"
+          }
+        }
+      },
+      "comment": "Instruction and action for copying the device sign-in code."
+    },
+    "mobile.failed": {
+      "comment": "Fallback session error when a more specific user-facing message is unavailable.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coś poszło nie tak"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Fehler ist aufgetreten"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une erreur est survenue"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se ha producido un error"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si è verificato un errore"
+          }
+        }
+      }
+    },
+    "mobile.helpCaptionsBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You see the two latest lines. Turn your phone sideways to give them more room. In caption settings, you can change the text size and background."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widzisz dwa najnowsze wiersze. Obróć telefon, aby dać im więcej miejsca. W ustawieniach napisów zmienisz rozmiar liter i tło."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du siehst die zwei neuesten Zeilen. Drehe dein Telefon, damit sie mehr Platz haben. In den Untertiteleinstellungen kannst du die Schriftgröße und den Hintergrund ändern."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous voyez les deux lignes les plus récentes. Tournez votre téléphone pour leur donner plus de place. Dans les réglages des sous-titres, vous pouvez changer la taille du texte et le fond."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ves las dos líneas más recientes. Gira el teléfono para darles más espacio. En los ajustes de subtítulos puedes cambiar el tamaño del texto y el fondo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedi le due righe più recenti. Ruota il telefono per dare loro più spazio. Nelle impostazioni dei sottotitoli puoi cambiare la dimensione del testo e lo sfondo."
+          }
+        }
+      },
+      "comment": "Help explaining the two latest caption lines, landscape orientation and appearance settings."
+    },
+    "mobile.helpCaptionsTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read comfortably"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czytaj wygodnie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lies bequem mit"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisez confortablement"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee cómodamente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi comodamente"
+          }
+        }
+      },
+      "comment": "Help topic title about readable captions and screen orientation."
+    },
+    "mobile.helpChooseBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose original captions, translated captions or spoken translation, then set the languages. You can translate between any two of the available languages."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz napisy w oryginale, tłumaczone napisy lub lektora i ustaw języki. Możesz tłumaczyć między dowolnymi dwoma dostępnymi językami."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle Originaluntertitel, übersetzte Untertitel oder die Sprachausgabe und lege die Sprachen fest. Du kannst zwischen allen verfügbaren Sprachen übersetzen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez les sous-titres originaux, les sous-titres traduits ou la traduction vocale, puis les langues. Vous pouvez traduire entre deux langues au choix parmi celles proposées."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige subtítulos originales, subtítulos traducidos o traducción en voz alta y configura los idiomas. Puedes traducir entre dos idiomas cualesquiera de los disponibles."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli sottotitoli originali, sottotitoli tradotti o traduzione vocale, poi imposta le lingue. Puoi tradurre tra due lingue qualsiasi tra quelle disponibili."
+          }
+        }
+      },
+      "comment": "Help for mode and language selection. The English requirement applies only to translation, not original captions."
+    },
+    "mobile.helpChooseTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a mode"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz tryb"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle einen Modus"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez un mode"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige un modo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli una modalità"
+          }
+        }
+      },
+      "comment": "Help topic title introducing all three modes, including original captions without translation."
+    },
+    "mobile.helpLectorBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a voice and volume in Options. Other audio becomes quieter while the translated voice speaks. Locking the phone pauses listening. Return to FielvioVox, tap Resume and confirm screen sharing. Stop ends the session."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W Opcjach wybierz głos i głośność. Oryginał przycisza się podczas mowy lektora. Blokada telefonu wstrzymuje słuchanie. Wróć do FielvioVox, wybierz Wznów i potwierdź udostępnianie. Zatrzymaj kończy sesję."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle Stimme und Lautstärke in den Optionen. Andere Audios werden während der Übersetzung leiser. Die Bildschirmsperre pausiert das Zuhören. Kehre zu FielvioVox zurück, tippe auf Fortsetzen und bestätige die Bildschirmfreigabe. Stoppen beendet die Sitzung."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez la voix et le volume dans Options. Les autres sons baissent pendant la traduction. Le verrouillage met l’écoute en pause. Revenez dans FielvioVox, touchez Reprendre et confirmez le partage d’écran. Arrêter termine la session."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige la voz y el volumen en Opciones. El audio original baja durante la traducción. Bloquear el teléfono pausa la escucha. Vuelve a FielvioVox, pulsa Reanudar y confirma compartir pantalla. Detener finaliza la sesión."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli voce e volume in Opzioni. L’audio originale si abbassa durante la traduzione. Il blocco schermo sospende l’ascolto. Torna a FielvioVox, tocca Riprendi e conferma la condivisione dello schermo. Interrompi termina la sessione."
+          }
+        }
+      },
+      "comment": "Voice and volume help, automatic ducking, manual Resume after screen lock and explicit system sharing consent. No automatic resume on unlocking. Stop ends the session. Match localized button names."
+    },
+    "mobile.helpLectorTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listen to the translation"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Słuchaj tłumaczenia"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Höre die Übersetzung"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écoutez la traduction"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escucha la traducción"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascolta la traduzione"
+          }
+        }
+      },
+      "comment": "Help topic title about listening to spoken translation."
+    },
+    "mobile.helpListenBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap Start and allow screen sharing. Play audio in another app. To read captions, return to FielvioVox; the other app must support background playback."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naciśnij Start i zezwól na udostępnianie ekranu. Odtwórz dźwięk w innej aplikacji. Aby czytać napisy, wróć do FielvioVox. Druga aplikacja musi obsługiwać odtwarzanie w tle."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf Starten und erlaube die Bildschirmfreigabe. Spiele Audio in einer anderen App ab. Kehre zum Lesen der Untertitel zu FielvioVox zurück. Die andere App muss die Wiedergabe im Hintergrund unterstützen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appuyez sur Démarrer et autorisez le partage d’écran. Lancez le son dans une autre app. Pour lire les sous-titres, revenez dans FielvioVox. L’autre app doit permettre la lecture en arrière-plan."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulsa Iniciar y permite compartir la pantalla. Reproduce audio en otra app. Para leer los subtítulos, vuelve a FielvioVox. La otra app debe permitir la reproducción en segundo plano."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocca Avvia e consenti la condivisione dello schermo. Riproduci audio in un’altra app. Per leggere i sottotitoli, torna a FielvioVox. L’altra app deve consentire la riproduzione in background."
+          }
+        }
+      },
+      "comment": "Start and screen-sharing steps, then source playback. Reading captions in FielvioVox requires the other app to support background playback. FielvioVox is a proper name."
+    },
+    "mobile.helpListenTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play a video or podcast"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Włącz film lub podcast"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spiele ein Video oder einen Podcast ab"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancez une vidéo ou un podcast"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduce un vídeo o un pódcast"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvia un video o un podcast"
+          }
+        }
+      },
+      "comment": "Help topic title about playing a video or podcast in another app."
+    },
+    "mobile.helpPrivacyBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Live: Audio is sent to OpenAI. Screen images and microphone audio are not sent. FielvioVox does not save recordings. Protected content may prevent audio capture."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W trybie Na żywo: Dźwięk trafia do OpenAI. Obraz ekranu i dźwięk z mikrofonu nie są wysyłane. FielvioVox nie zapisuje nagrań. Treści chronione mogą blokować przechwytywanie dźwięku."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Modus Live: Der Ton wird an OpenAI gesendet, Bildschirmbilder und Mikrofonton nicht. FielvioVox speichert keine Aufnahmen. Geschützte Inhalte können die Tonerfassung verhindern."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En mode En direct : Le son est envoyé à OpenAI. Ni l’image de l’écran ni le son du micro ne sont envoyés. FielvioVox ne conserve aucun enregistrement. Les contenus protégés peuvent empêcher la capture du son."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el modo En directo: El audio se envía a OpenAI. No se envían imágenes de la pantalla ni audio del micrófono. FielvioVox no guarda grabaciones. El contenido protegido puede impedir la captura de audio."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In modalità Dal vivo: L’audio viene inviato a OpenAI. Le immagini dello schermo e l’audio del microfono non vengono inviati. FielvioVox non salva registrazioni. I contenuti protetti possono impedire l’acquisizione dell’audio."
+          }
+        }
+      },
+      "comment": "Privacy disclosure: audio goes to OpenAI; screen images and microphone audio are not sent; FielvioVox saves no recordings; protected content may prevent audio capture. Do not add provider-retention claims. OpenAI and FielvioVox are proper names."
+    },
+    "mobile.helpPrivacyTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your audio and privacy"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoje audio i prywatność"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein Audio und Datenschutz"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre audio et votre vie privée"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu audio y tu privacidad"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo audio e la tua privacy"
+          }
+        }
+      },
+      "comment": "Help topic title about audio processing and privacy."
+    },
+    "mobile.languages": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Languages"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Języki"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprachen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langues"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idiomas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lingue"
+          }
+        }
+      },
+      "comment": "Short heading grouping the original and translation language choices."
+    },
+    "mobile.lector": {
+      "comment": "Mode name: the translation is played aloud, without captions. Use the same name as mobile.lectorSettings.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spoken translation"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lektor"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprachausgabe"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traduction vocale"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducción en voz alta"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traduzione vocale"
+          }
+        }
+      }
+    },
+    "mobile.lectorCompact": {
+      "comment": "Short name of spoken translation mode on compact accessibility layouts. Full mode name remains the accessibility label and the choice-list title.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lektor"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorlesen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voix"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce"
+          }
+        }
+      }
+    },
+    "mobile.lectorHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listen to the translation while using another app."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Słuchaj tłumaczenia podczas korzystania z innej aplikacji."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Höre die Übersetzung, während du eine andere App nutzt."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écoutez la traduction en utilisant une autre app."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escucha la traducción mientras usas otra app."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascolta la traduzione mentre usi un’altra app."
+          }
+        }
+      },
+      "comment": "Mode hint: translated speech can be heard while another app remains in use."
+    },
+    "mobile.lectorSettings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spoken translation"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lektor"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprachausgabe"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traduction vocale"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducción en voz alta"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traduzione vocale"
+          }
+        }
+      },
+      "comment": "Options item and settings page for spoken translation. Use the same name as mobile.lector."
+    },
+    "mobile.lectorVolume": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice volume"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Głośność lektora"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lautstärke der Sprachausgabe"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume de la voix"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volumen de la voz"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume della voce"
+          }
+        }
+      },
+      "comment": "Label for spoken translation volume; it does not control the source app or system volume."
+    },
+    "mobile.listening": {
+      "comment": "Short status for an active session, including when the source is silent. Do not promise continuous speech or translation output. Input comes from screen sharing, not the microphone.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listening"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Słuchanie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktiv"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écoute en cours"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchando"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ascolto in corso"
+          }
+        }
+      }
+    },
+    "mobile.liteDailyAllowance": {
+      "comment": "Short Lite banner explanation: a five-minute daily allowance and a full edition without a daily limit. Keep factual and concise.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minutes a day. Full version: no daily limit."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minut dziennie. Pełna wersja bez dziennego limitu."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 Minuten täglich. Vollversion ohne Tageslimit."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minutes par jour. Version complète sans limite quotidienne."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minutos al día. Versión completa sin límite diario."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minuti al giorno. Versione completa senza limite giornaliero."
+          }
+        }
+      }
+    },
+    "mobile.liteDownloadFull": {
+      "comment": "Link label for downloading the full edition, shown only when a valid download address is configured.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get the full version"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz pełną wersję"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vollversion herunterladen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Télécharger la version complète"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar la versión completa"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica la versione completa"
+          }
+        }
+      }
+    },
+    "mobile.liteFullAvailable": {
+      "comment": "Lite information: the full edition has no daily usage limit; do not imply free service or guaranteed provider access.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full version with no daily limit."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pełna wersja bez dziennego limitu."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vollversion ohne Tageslimit."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version complète sans limite quotidienne."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versión completa sin límite diario."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versione completa senza limite giornaliero."
+          }
+        }
+      }
+    },
+    "mobile.liteFullComingSoon": {
+      "comment": "Shown when no download address is configured. It is informational, not an active download button.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download link coming soon."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link do pobrania wkrótce."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download-Link folgt in Kürze."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lien de téléchargement bientôt disponible."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enlace de descarga disponible pronto."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link per il download disponibile a breve."
+          }
+        }
+      }
+    },
+    "mobile.liteInfo": {
+      "comment": "Title of the Lite edition information page. Lite is part of the edition name; do not translate it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Lite"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O wersji Lite"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über Lite"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À propos de Lite"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acerca de Lite"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni su Lite"
+          }
+        }
+      }
+    },
+    "mobile.liteLimitReached": {
+      "comment": "Short status after today’s shared Lite allowance is exhausted.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daily limit reached"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dzisiejszy limit wykorzystany"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tageslimit erreicht"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite quotidienne atteinte"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Límite diario alcanzado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite giornaliero raggiunto"
+          }
+        }
+      }
+    },
+    "mobile.liteRemaining": {
+      "comment": "Lite banner showing today’s remaining time. The single %@ is a preformatted minutes-and-seconds value; preserve it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remaining today: %@"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pozostało dziś: %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute übrig: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps restant aujourd’hui : %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo restante hoy: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo rimasto oggi: %@"
+          }
+        }
+      }
+    },
+    "mobile.liteSharedAllowance": {
+      "comment": "Lite information: one total five-minute daily budget is shared by all three modes, not five minutes per mode.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minutes a day, shared by all three modes."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minut dziennie, łącznie na wszystkie trzy tryby."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 Minuten täglich, gemeinsam für alle drei Modi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minutes par jour au total pour les trois modes."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minutos al día en total para los tres modos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 minuti al giorno in totale per le tre modalità."
+          }
+        }
+      }
+    },
+    "mobile.liteUsageUnavailable": {
+      "comment": "Error reading or saving the local daily usage budget; starting is blocked. Do not describe only read failures.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to check today’s limit. Restart the app."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można sprawdzić dzisiejszego limitu. Uruchom aplikację ponownie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das heutige Limit lässt sich nicht prüfen. Starte die App neu."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de vérifier la limite du jour. Relancez l’app."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede consultar el límite de hoy. Reinicia la app."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile verificare il limite di oggi. Riavvia l’app."
+          }
+        }
+      }
+    },
+    "mobile.loginCodeInstructions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in with ChatGPT and paste the code."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaloguj się kontem ChatGPT i wklej kod."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit ChatGPT anmelden und den Code einfügen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connectez-vous avec ChatGPT, puis collez le code."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión con ChatGPT y pega el código."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi con ChatGPT e incolla il codice."
+          }
+        }
+      },
+      "comment": "Short sign-in instruction after copying the device code. The adjacent button opens and names OpenAI. ChatGPT is a proper name; preserve it and keep this instruction concise."
+    },
+    "mobile.loginPreparing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparing sign-in…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przygotowujemy logowanie…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmeldung wird vorbereitet…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Préparation de la connexion…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparando el inicio de sesión…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparazione dell’accesso…"
+          }
+        }
+      },
+      "comment": "Progress message while a fresh device sign-in code is being prepared."
+    },
+    "mobile.loginPrivacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Session audio is sent to OpenAI."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dźwięk sesji trafia do OpenAI."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI erhält das Audio der Sitzung."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI reçoit l’audio de la session."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI recibe el audio de la sesión."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI riceve l’audio della sessione."
+          }
+        }
+      },
+      "comment": "Signed-out disclosure that session audio is sent to OpenAI. OpenAI is a proper name; do not add storage or retention claims."
+    },
+    "mobile.loginRetry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We could not confirm your sign-in. Please try again."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się potwierdzić logowania. Spróbuj ponownie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Anmeldung konnte nicht bestätigt werden. Versuche es erneut."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de confirmer votre connexion. Réessayez."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hemos podido confirmar el inicio de sesión. Inténtalo de nuevo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non è stato possibile confermare l’accesso. Riprova."
+          }
+        }
+      },
+      "comment": "Error when sign-in could not be confirmed; a new attempt obtains a fresh code."
+    },
+    "mobile.mode": {
+      "comment": "Short heading for choosing original captions, translated captions or spoken translation.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modus"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modalità"
+          }
+        }
+      }
+    },
+    "mobile.networkError": {
+      "comment": "Connection error prompting the user to check internet access.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check your internet connection."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdź połączenie z internetem."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfe deine Internetverbindung."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez votre connexion Internet."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprueba tu conexión a internet."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controlla la connessione a Internet."
+          }
+        }
+      }
+    },
+    "mobile.next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dalej"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivant"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siguiente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanti"
+          }
+        }
+      },
+      "comment": "Accessibility label for moving to the next page of a paginated screen."
+    },
+    "mobile.noText": {
+      "comment": "Placeholder in the caption area before speech from the source audio produces captions.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captions appear here when speech begins."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisy pojawią się tutaj po rozpoczęciu wypowiedzi."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untertitel erscheinen hier, sobald gesprochen wird."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les sous-titres s’afficheront ici dès que quelqu’un parlera."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los subtítulos aparecerán aquí cuando alguien hable."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I sottotitoli appariranno qui quando qualcuno parlerà."
+          }
+        }
+      }
+    },
+    "mobile.original": {
+      "comment": "Compact label for the original audio language. Original is also valid in German, French and Spanish.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oryginał"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Originale"
+          }
+        }
+      }
+    },
+    "mobile.pageAccessibility": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Page %@ of %@"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strona %@ z %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seite %@ von %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Page %@ sur %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página %@ de %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagina %@ di %@"
+          }
+        }
+      },
+      "comment": "VoiceOver page position. First %@ is the localized current page number; second %@ is the localized total page count. Preserve both string placeholders in that order."
+    },
+    "mobile.pause": {
+      "comment": "Button that pauses an active session. Pause is also the correct French label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pauza"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausieren"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausa"
+          }
+        }
+      }
+    },
+    "mobile.paused": {
+      "comment": "Short status: the current session is paused.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paused"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wstrzymano"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausiert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En pause"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En pausa"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In pausa"
+          }
+        }
+      }
+    },
+    "mobile.previous": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wstecz"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurück"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Précédent"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anterior"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indietro"
+          }
+        }
+      },
+      "comment": "Accessibility label for moving to the previous page, not leaving the current screen."
+    },
+    "mobile.ready": {
+      "comment": "Short session status: ready to start.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gotowe"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereit"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prêt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto"
+          }
+        }
+      }
+    },
+    "mobile.resume": {
+      "comment": "Button that resumes a paused session.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wznów"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortsetzen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprendre"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reanudar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprendi"
+          }
+        }
+      }
+    },
+    "mobile.runtimeUnavailable": {
+      "comment": "Error when a required live-session component is missing from the app. Avoid developer terms such as runtime or engine. FielvioVox is a proper name.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox is missing a component needed for live sessions."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W FielvioVox brakuje składnika potrzebnego do sesji na żywo."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox fehlt eine Komponente für Live-Sitzungen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il manque à FielvioVox un composant nécessaire aux sessions en direct."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A FielvioVox le falta un componente necesario para las sesiones en directo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A FielvioVox manca un componente necessario per le sessioni dal vivo."
+          }
+        }
+      }
+    },
+    "mobile.sessionExpired": {
+      "comment": "Authentication has expired; ask the user to sign in again.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your sign-in has expired. Sign in again."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logowanie wygasło. Zaloguj się ponownie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Anmeldung ist abgelaufen. Melde dich erneut an."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre connexion a expiré. Reconnectez-vous."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu sesión ha caducado. Inicia sesión de nuevo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’accesso è scaduto. Accedi di nuovo."
+          }
+        }
+      }
+    },
+    "mobile.settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Options"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcje"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Options"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opciones"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opzioni"
+          }
+        }
+      },
+      "comment": "Short navigation title for app options. Options is also the correct French label."
+    },
+    "mobile.sharing": {
+      "comment": "Status asking the user to allow screen sharing in the system permission dialog.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow screen sharing"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól na udostępnianie ekranu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bildschirmfreigabe erlauben"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisez le partage d’écran"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite compartir la pantalla"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti la condivisione dello schermo"
+          }
+        }
+      }
+    },
+    "mobile.signIn": {
+      "comment": "Primary button that begins device-code sign-in with a ChatGPT account. ChatGPT is a proper name; do not translate it.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in with ChatGPT"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaloguj się przez ChatGPT"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit ChatGPT anmelden"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connexion ChatGPT"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar sesión con ChatGPT"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi con ChatGPT"
+          }
+        }
+      }
+    },
+    "mobile.signOut": {
+      "comment": "Options action that ends this app’s session and removes its saved OpenAI credentials; it does not promise sign-out from other apps. Preserve the proper name OpenAI.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign out of OpenAI"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyloguj z OpenAI"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von OpenAI abmelden"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se déconnecter d’OpenAI"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar sesión en OpenAI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esci da OpenAI"
+          }
+        }
+      }
+    },
+    "mobile.signedOut": {
+      "comment": "Short status asking the user to sign in before starting.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in to begin"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaloguj się, aby rozpocząć"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Starten anmelden"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connectez-vous pour commencer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión para comenzar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi per iniziare"
+          }
+        }
+      }
+    },
+    "mobile.signingOut": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signing out"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wylogowywanie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abmeldung läuft"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déconnexion en cours"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrando sesión"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnessione in corso"
+          }
+        }
+      },
+      "comment": "Short status while local session cleanup and removal of saved credentials finish."
+    },
+    "mobile.sourceLanguage": {
+      "comment": "Picker label for the language spoken in the source audio; this is not the app language.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source language"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Język nagrania"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgangssprache"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue source"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma de origen"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lingua di origine"
+          }
+        }
+      }
+    },
+    "mobile.start": {
+      "comment": "Button that starts session preparation and requests screen-sharing permission. Start is also a standard Polish label.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démarrer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvia"
+          }
+        }
+      }
+    },
+    "mobile.stop": {
+      "comment": "Button that ends the session and immediately silences spoken translation.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatrzymaj"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stoppen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interrompi"
+          }
+        }
+      }
+    },
+    "mobile.stopping": {
+      "comment": "Short status while session cleanup finishes; spoken translation is already silent.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopping"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatrzymywanie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird gestoppt"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêt en cours"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deteniendo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arresto in corso"
+          }
+        }
+      }
+    },
+    "mobile.swapLanguages": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swap languages"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamień języki"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprachen tauschen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inverser les langues"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intercambiar idiomas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inverti le lingue"
+          }
+        }
+      },
+      "comment": "Accessibility label for swapping the original and translation languages."
+    },
+    "mobile.targetLanguage": {
+      "comment": "Picker label for the language of the translated text or voice.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Target language"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Język tłumaczenia"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zielsprache"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue cible"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma de destino"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lingua di destinazione"
+          }
+        }
+      }
+    },
+    "mobile.translatedCaptions": {
+      "comment": "Mode name: written captions translated into the selected target language.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translated captions"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tłumaczone napisy"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übersetzte Untertitel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sous-titres traduits"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subtítulos traducidos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sottotitoli tradotti"
+          }
+        }
+      }
+    },
+    "mobile.translation": {
+      "comment": "Compact label for the translation language.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translation"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tłumaczenie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übersetzung"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traduction"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traducción"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traduzione"
+          }
+        }
+      }
+    },
+    "mobile.translationHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the translation in your language."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czytaj tłumaczenie w swoim języku."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lies die Übersetzung in deiner Sprache."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisez la traduction dans votre langue."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee la traducción en tu idioma."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi la traduzione nella tua lingua."
+          }
+        }
+      },
+      "comment": "Mode hint for captions in the selected translation language."
+    },
+    "mobile.uiLanguage": {
+      "comment": "Picker label for the app interface language, independent of the session languages.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App language"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Język aplikacji"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Sprache"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue de l’application"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma de la aplicación"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lingua dell’app"
+          }
+        }
+      }
+    },
+    "mobile.unsupportedPair": {
+      "comment": "Translation requires English as either source or target. This restriction does not apply to original captions.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose two different languages."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz dwa różne języki."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle zwei unterschiedliche Sprachen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez deux langues différentes."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige dos idiomas diferentes."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli due lingue diverse."
+          }
+        }
+      }
+    },
+    "mobile.unsupportedVoice": {
+      "comment": "The selected voice is unavailable for this session; do not imply it is unavailable to every account.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This voice is unavailable for this session."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ten głos jest niedostępny dla tej sesji."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Stimme ist für die Sitzung nicht verfügbar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette voix est indisponible pour cette session."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta voz no está disponible para esta sesión."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa voce non è disponibile per la sessione."
+          }
+        }
+      }
+    },
+    "mobile.voice": {
+      "comment": "Picker label for the spoken translation voice. Individual voice names are proper names and must not be translated.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Głos"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stimme"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voix"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voce"
+          }
+        }
+      }
+    },
+    "mobile.welcomeDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captions and audio translation"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisy i tłumaczenie audio"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untertitel und Übersetzung"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sous-titres et traduction audio"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subtítulos y traducción de audio"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sottotitoli e traduzione audio"
+          }
+        }
+      },
+      "comment": "Short signed-out description of captions and translation for phone audio; do not imply microphone recording."
+    },
+    "mobile.userGuide": {
+      "comment": "User guide navigation title.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instrukcja obsługi"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "User guide"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bedienungsanleitung"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode d’emploi"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guía de uso"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guida all’uso"
+          }
+        }
+      }
+    },
+    "mobile.privacyPolicy": {
+      "comment": "FielvioVox Mobile privacy policy: privacyPolicy. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polityka prywatności"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy policy"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutzerklärung"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Politique de confidentialité"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de privacidad"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informativa sulla privacy"
+          }
+        }
+      }
+    },
+    "mobile.privacyUpdated": {
+      "comment": "Privacy policy for implemented Live and optional calling modes. Distinguish on-device data, configured calling service, OpenAI and Telnyx; do not imply provider retention guarantees.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualizacja: 11 listopada 2026"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updated: 11 November 2026"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisiert: 11. November 2026"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mise à jour : 11 novembre 2026"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualización: 11 de noviembre de 2026"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiornamento: 11 novembre 2026"
+          }
+        }
+      }
+    },
+    "mobile.privacyIntro": {
+      "comment": "FielvioVox Mobile privacy policy: privacyIntro. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta polityka opisuje FielvioVox na iPhonie. Twórcą aplikacji jest Kamil Wójcik. Kontakt w sprawach prywatności: kamil.wojcik@fielvio.pl."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This policy describes FielvioVox on iPhone. The app is created by Kamil Wójcik. For privacy matters, contact kamil.wojcik@fielvio.pl."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Erklärung beschreibt FielvioVox auf dem iPhone. Entwickler der App ist Kamil Wójcik. Kontakt zum Datenschutz: kamil.wojcik@fielvio.pl."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette politique décrit FielvioVox sur iPhone. L’application est créée par Kamil Wójcik. Pour toute question de confidentialité : kamil.wojcik@fielvio.pl."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta política describe FielvioVox en el iPhone. El creador de la aplicación es Kamil Wójcik. Contacto para cuestiones de privacidad: kamil.wojcik@fielvio.pl."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa informativa descrive FielvioVox su iPhone. L’app è creata da Kamil Wójcik. Per questioni sulla privacy: kamil.wojcik@fielvio.pl."
+          }
+        }
+      }
+    },
+    "mobile.privacyAudioTitle": {
+      "comment": "FielvioVox Mobile privacy policy: privacyAudioTitle. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dźwięk i tłumaczenie"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio and translation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio und Übersetzung"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio et traduction"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio y traducción"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio e traduzione"
+          }
+        }
+      }
+    },
+    "mobile.privacyAudioBody": {
+      "comment": "Privacy policy for implemented Live and optional calling modes. Distinguish on-device data, configured calling service, OpenAI and Telnyx; do not imply provider retention guarantees.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W trybie Na żywo sesja zaczyna się po wybraniu Start i zatwierdzeniu udostępniania przez system. Dźwięk telefonu oraz instrukcje potrzebne do napisów lub tłumaczenia trafiają bezpośrednio do OpenAI. Tryb Na żywo nie wysyła obrazu ekranu ani dźwięku mikrofonu i nie zapisuje nagrań. Treść sesji Na żywo nie trafia do twórcy aplikacji."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Live, a session starts after you tap Start and approve system sharing. Audio from your phone and the instructions needed for captions or translation go directly to OpenAI. Live does not send screen images or microphone audio and does not save recordings. Live content is not sent to the app’s developer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Modus Live beginnt eine Sitzung nach Start und der Systemfreigabe. Audio vom Telefon und Anweisungen für Untertitel oder Übersetzung gehen direkt an OpenAI. Live sendet weder Bildschirmbilder noch Mikrofon-Audio und speichert keine Aufnahmen. Live-Inhalte werden nicht an den App-Entwickler gesendet."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En mode En direct, une session commence après un appui sur Démarrer et l’autorisation système. L’audio du téléphone et les instructions pour les sous-titres ou la traduction vont directement à OpenAI. Ce mode n’envoie ni images d’écran ni audio du microphone et ne sauvegarde pas d’enregistrements. Son contenu n’est pas envoyé au développeur."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En el modo En directo, la sesión empieza al pulsar Iniciar y aprobar el permiso del sistema. El audio del teléfono y las instrucciones de subtítulos o traducción van directamente a OpenAI. Este modo no envía imágenes de pantalla ni audio del micrófono y no guarda grabaciones. Su contenido no se envía al desarrollador."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In modalità Dal vivo, la sessione inizia dopo Avvia e l’autorizzazione di sistema. L’audio del telefono e le istruzioni per sottotitoli o traduzione vanno direttamente a OpenAI. Questa modalità non invia immagini dello schermo né audio del microfono e non salva registrazioni. Il contenuto non viene inviato allo sviluppatore."
+          }
+        }
+      }
+    },
+    "mobile.privacyLocalTitle": {
+      "comment": "FielvioVox Mobile privacy policy: privacyLocalTitle. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dane na iPhonie"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data on your iPhone"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daten auf dem iPhone"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données sur l’iPhone"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos en el iPhone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dati sull’iPhone"
+          }
+        }
+      }
+    },
+    "mobile.privacyLocalBody": {
+      "comment": "Privacy policy for implemented Live and optional calling modes. Distinguish on-device data, configured calling service, OpenAI and Telnyx; do not imply provider retention guarantees.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekst sesji Na żywo pozostaje w pamięci i jest usuwany przy wylogowaniu lub zakończeniu procesu aplikacji. Ustawienia i kontakty do rozmów są zapisane lokalnie. Lite zapisuje też dzienne wykorzystanie. Dane logowania i kod dostępu do usługi rozmów są w chronionym Keychain iPhone’a. FielvioVox nie otrzymuje hasła ChatGPT ani nie korzysta z książki adresowej telefonu."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live session text stays in memory and is cleared when you sign out or the app’s process ends. Settings and calling contacts are saved locally. Lite also saves daily usage. Sign-in credentials and the calling service access code are stored in the iPhone’s protected Keychain. FielvioVox does not receive your ChatGPT password or access your phone’s address book."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Sitzungstext bleibt im Speicher und wird beim Abmelden oder Prozessende gelöscht. Einstellungen und Anrufkontakte werden lokal gespeichert. Lite speichert auch die tägliche Nutzung. Anmeldedaten und der Zugangscode des Anrufdienstes liegen im geschützten iPhone-Schlüsselbund. FielvioVox erhält weder dein ChatGPT-Passwort noch Zugriff auf das Adressbuch."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le texte En direct reste en mémoire et est effacé à la déconnexion ou à la fermeture du processus. Réglages et contacts d’appels sont enregistrés localement. Lite enregistre aussi l’usage quotidien. Identifiants et code du service d’appels sont dans le trousseau protégé de l’iPhone. FielvioVox ne reçoit pas votre mot de passe ChatGPT et n’accède pas au carnet d’adresses."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El texto de En directo permanece en memoria y se borra al cerrar sesión o terminar el proceso. Los ajustes y contactos se guardan localmente. Lite guarda también el uso diario. Las credenciales y el código del servicio están en el llavero protegido del iPhone. FielvioVox no recibe tu contraseña de ChatGPT ni accede a la agenda."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il testo Dal vivo rimane in memoria e viene cancellato alla disconnessione o alla chiusura del processo. Impostazioni e contatti sono salvati localmente. Lite salva anche l’uso giornaliero. Credenziali e codice del servizio sono nel portachiavi protetto di iPhone. FielvioVox non riceve la password ChatGPT e non accede alla rubrica."
+          }
+        }
+      }
+    },
+    "mobile.privacyOpenAITitle": {
+      "comment": "FielvioVox Mobile privacy policy: privacyOpenAITitle. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoje konto OpenAI"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your OpenAI account"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dein OpenAI-Konto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre compte OpenAI"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu cuenta de OpenAI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo account OpenAI"
+          }
+        }
+      }
+    },
+    "mobile.privacyOpenAIBody": {
+      "comment": "FielvioVox Mobile privacy policy: privacyOpenAIBody. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI przetwarza dane w ramach usługi przypisanej do Twojego konta. Sposób ich wykorzystania i okres przechowywania zależą od zasad tej usługi oraz ustawień konta. Szczegóły, w tym informacje o Twoich prawach i międzynarodowym przekazywaniu danych, znajdziesz w polityce OpenAI. FielvioVox nie zarządza danymi zapisanymi u OpenAI."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI processes data through the service associated with your account. How data is used and how long it is kept depend on that service’s policies and your account settings. OpenAI’s privacy policy explains the details, including your rights and international data transfers. FielvioVox does not manage data stored by OpenAI."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI verarbeitet Daten im Rahmen des Dienstes deines Kontos. Nutzung und Speicherdauer richten sich nach dessen Regeln und deinen Kontoeinstellungen. Die Datenschutzerklärung von OpenAI erläutert auch deine Rechte und internationale Datenübermittlungen. FielvioVox verwaltet keine bei OpenAI gespeicherten Daten."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI traite les données dans le cadre du service associé à votre compte. Leur utilisation et leur durée de conservation dépendent des règles de ce service et des réglages de votre compte. La politique d’OpenAI précise notamment vos droits et les transferts internationaux de données. FielvioVox ne gère pas les données conservées par OpenAI."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI trata los datos mediante el servicio asociado a tu cuenta. Su uso y plazo de conservación dependen de las normas del servicio y de los ajustes de tu cuenta. La política de OpenAI explica también tus derechos y las transferencias internacionales de datos. FielvioVox no gestiona los datos guardados por OpenAI."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI tratta i dati attraverso il servizio associato al tuo account. Utilizzo e durata di conservazione dipendono dalle regole del servizio e dalle impostazioni dell’account. L’informativa di OpenAI spiega anche i tuoi diritti e i trasferimenti internazionali di dati. FielvioVox non gestisce i dati conservati da OpenAI."
+          }
+        }
+      }
+    },
+    "mobile.privacyControlTitle": {
+      "comment": "FielvioVox Mobile privacy policy: privacyControlTitle. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoja kontrola"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your controls"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Kontrolle"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos commandes"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu control"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo controllo"
+          }
+        }
+      }
+    },
+    "mobile.privacyControlBody": {
+      "comment": "Privacy policy for implemented Live and optional calling modes. Distinguish on-device data, configured calling service, OpenAI and Telnyx; do not imply provider retention guarantees.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pauza i Stop odcinają nowe audio Na żywo. Zakończ wstrzymuje wysyłanie nowego audio mikrofonu i zleca rozłączenie. Wylogowanie z OpenAI usuwa lokalne dane logowania i tekst Na żywo, zachowując ustawienia, kontakty, kod dostępu do usługi rozmów i licznik Lite. Nie usuwa konta ani danych u dostawców."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause and Stop cut off new Live audio. End call stops sending new microphone audio and requests disconnection. Signing out of OpenAI removes local sign-in credentials and Live text, while keeping settings, calling contacts, the calling service access code and the Lite counter. It does not delete your account or data held by providers."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause und Stopp unterbrechen neues Live-Audio. Auflegen stoppt neues Mikrofon-Audio und fordert die Trennung an. Die OpenAI-Abmeldung löscht lokale Anmeldedaten und Live-Text, behält aber Einstellungen, Kontakte, den Zugangscode des Anrufdienstes und den Lite-Zähler. Sie löscht weder dein Konto noch Daten bei Anbietern."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause et Arrêter coupent le nouvel audio En direct. Raccrocher arrête le nouvel audio du microphone et demande la déconnexion. Se déconnecter d’OpenAI supprime les identifiants locaux et le texte En direct, mais conserve réglages, contacts, code du service et compteur Lite. Cela ne supprime ni votre compte ni les données chez les fournisseurs."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausa y Detener cortan el audio nuevo de En directo. Colgar detiene el audio nuevo del micrófono y solicita la desconexión. Cerrar sesión en OpenAI elimina credenciales locales y texto En directo, pero conserva ajustes, contactos, código del servicio y contador Lite. No elimina tu cuenta ni datos de los proveedores."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausa e Interrompi bloccano il nuovo audio Dal vivo. Termina interrompe il nuovo audio del microfono e richiede la disconnessione. Uscire da OpenAI elimina credenziali locali e testo Dal vivo, mantenendo impostazioni, contatti, codice del servizio e contatore Lite. Non elimina l’account né i dati presso i fornitori."
+          }
+        }
+      }
+    },
+    "mobile.privacyContactTitle": {
+      "comment": "FielvioVox Mobile privacy policy: privacyContactTitle. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakt"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontakt"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contacto"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contatti"
+          }
+        }
+      }
+    },
+    "mobile.privacyContactBody": {
+      "comment": "FielvioVox Mobile privacy policy: privacyContactBody. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pytania i prośby dotyczące danych możesz przesłać na kamil.wojcik@fielvio.pl. Jeśli napiszesz do twórcy, Twój adres i treść wiadomości posłużą do obsługi tej sprawy. Sprawy dotyczące danych konta OpenAI kieruj do OpenAI zgodnie z jego polityką prywatności."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send privacy questions and data requests to kamil.wojcik@fielvio.pl. If you contact the developer, your email address and message will be used to handle your request. Contact OpenAI about your OpenAI account data as explained in its privacy policy."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fragen und Anfragen zu deinen Daten kannst du an kamil.wojcik@fielvio.pl senden. Bei einer Nachricht an den Entwickler werden deine E-Mail-Adresse und der Inhalt zur Bearbeitung deines Anliegens verwendet. Für Daten deines OpenAI-Kontos wende dich gemäß dessen Datenschutzerklärung an OpenAI."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyez vos questions et demandes concernant vos données à kamil.wojcik@fielvio.pl. Si vous écrivez au créateur, votre adresse et votre message serviront à traiter votre demande. Pour les données de votre compte OpenAI, contactez OpenAI selon sa politique de confidentialité."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envía preguntas y solicitudes sobre tus datos a kamil.wojcik@fielvio.pl. Si escribes al creador, tu dirección y mensaje se utilizarán para atender tu consulta. Para los datos de tu cuenta de OpenAI, contacta con OpenAI según su política de privacidad."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invia domande e richieste sui tuoi dati a kamil.wojcik@fielvio.pl. Se scrivi al creatore, il tuo indirizzo e il messaggio serviranno a gestire la richiesta. Per i dati del tuo account OpenAI, contatta OpenAI secondo la sua informativa sulla privacy."
+          }
+        }
+      }
+    },
+    "mobile.privacyOpenAILink": {
+      "comment": "FielvioVox Mobile privacy policy: privacyOpenAILink. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polityka prywatności OpenAI"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI privacy policy"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutzerklärung von OpenAI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Politique de confidentialité d’OpenAI"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de privacidad de OpenAI"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informativa sulla privacy di OpenAI"
+          }
+        }
+      }
+    },
+    "mobile.privacyContactLink": {
+      "comment": "FielvioVox Mobile privacy policy: privacyContactLink. Describes the iPhone implementation; OpenAI retention is governed by its own policy and account settings.",
+      "localizations": {
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisz w sprawie prywatności"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact about privacy"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Datenschutz schreiben"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire au sujet de la confidentialité"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consultar sobre privacidad"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi per la privacy"
+          }
+        }
+      }
+    },
+    "mobile.audioRoutePaused": {
+      "comment": "Main-screen narrator pause after iOS reports loss of the audio output device. Keep configuration and explicit Resume/Stop visible. Do not resume or switch narrator output automatically. Captions continue unless capture itself fails.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio device disconnected. Tap Resume."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odłączono urządzenie audio. Wybierz Wznów."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audiogerät getrennt. Wähle Fortsetzen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appareil audio déconnecté. Touchez Reprendre."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo de audio desconectado. Pulsa Reanudar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo audio scollegato. Tocca Riprendi."
+          }
+        }
+      }
+    },
+    "mobile.audioConsentTitle": {
+      "comment": "Explicit audio sharing consent before the first session, or public FielvioVox privacy policy link. OpenAI is the audio processor.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send audio to OpenAI?"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przesyłać audio do OpenAI?"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio an OpenAI senden?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer l’audio à OpenAI ?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Enviar audio a OpenAI?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inviare l’audio a OpenAI?"
+          }
+        }
+      }
+    },
+    "mobile.audioConsentBody": {
+      "comment": "Explicit audio sharing consent before the first session, or public FielvioVox privacy policy link. OpenAI is the audio processor.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "During a session, audio from other apps is sent to OpenAI to create captions and translations. It may include personal information. OpenAI processes it under the terms and privacy settings of your account. Stop ends sharing. Signing out clears this permission."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podczas sesji dźwięk z innych aplikacji trafia do OpenAI, aby tworzyć napisy i tłumaczenia. Może zawierać dane osobowe. OpenAI przetwarza go zgodnie z zasadami i ustawieniami prywatności Twojego konta. Stop kończy przesyłanie. Wylogowanie usuwa tę zgodę."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Während einer Sitzung wird Audio aus anderen Apps an OpenAI gesendet, um Untertitel und Übersetzungen zu erstellen. Es kann personenbezogene Daten enthalten. OpenAI verarbeitet es gemäß den Bedingungen und Datenschutzeinstellungen deines Kontos. Stopp beendet die Übertragung. Beim Abmelden wird diese Erlaubnis gelöscht."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant une session, l’audio des autres apps est envoyé à OpenAI pour créer des sous-titres et des traductions. Il peut contenir des données personnelles. OpenAI le traite selon les conditions et les paramètres de confidentialité de votre compte. Arrêter met fin au partage. La déconnexion efface cette autorisation."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durante una sesión, el audio de otras apps se envía a OpenAI para crear subtítulos y traducciones. Puede incluir datos personales. OpenAI lo procesa según las condiciones y los ajustes de privacidad de tu cuenta. Detener finaliza el envío. Cerrar sesión borra este permiso."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durante una sessione, l’audio delle altre app viene inviato a OpenAI per creare sottotitoli e traduzioni. Può contenere dati personali. OpenAI lo elabora secondo le condizioni e le impostazioni di privacy del tuo account. Interrompi termina l’invio. Uscire dall’account cancella questo consenso."
+          }
+        }
+      }
+    },
+    "mobile.audioConsentAllow": {
+      "comment": "Explicit audio sharing consent before the first session, or public FielvioVox privacy policy link. OpenAI is the audio processor.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow and continue"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól i kontynuuj"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlauben und fortfahren"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser et continuer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir y continuar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti e continua"
+          }
+        }
+      }
+    },
+    "mobile.privacyWebsiteLink": {
+      "comment": "Explicit audio sharing consent before the first session, or public FielvioVox privacy policy link. OpenAI is the audio processor.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FielvioVox privacy policy online"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polityka prywatności FielvioVox online"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutzerklärung von FielvioVox online"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Politique de confidentialité de FielvioVox en ligne"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de privacidad de FielvioVox en línea"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informativa sulla privacy di FielvioVox online"
+          }
+        }
+      }
+    },
+    "mobile.fielvioContactInvitation": {
+      "comment": "Invitation to get in touch, shown next to the link to the Fielvio website.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enjoying the app and want more? Get in touch."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podoba Ci się aplikacja i masz ochotę na więcej? Skontaktuj się z nami."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gefällt dir die App und möchtest du mehr? Melde dich bei uns."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app vous plaît et vous souhaitez aller plus loin ? Contactez-nous."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Te gusta la app y quieres más? Ponte en contacto con nosotros."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ti piace l’app e vuoi qualcosa in più? Contattaci."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
